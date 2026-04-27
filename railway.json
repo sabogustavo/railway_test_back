@@ -1,0 +1,23 @@
+{
+  "networking": {
+    "serviceDomains": {
+      "backend-production-5019.up.railway.app": {
+        "port": 8000
+      }
+    }
+  },
+  "variables": {
+    "DATABASE_URL": {
+      "value": "${{Postgres.DATABASE_URL}}"
+    }
+  },
+  "deploy": {
+    "ipv6EgressEnabled": false,
+    "multiRegionConfig": {
+      "us-west2": {
+        "numReplicas": 1
+      }
+    }
+  },
+  "build": {}
+}
